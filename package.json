@@ -1,0 +1,10 @@
+{
+  "name": "marketlens",
+  "private": true,
+  "packageManager": "pnpm@10.26.0",
+  "engines": { "node": ">=22.18.0" },
+  "scripts": {
+    "test": "corepack pnpm -r --if-present test",
+    "typecheck": "corepack pnpm -r --if-present typecheck"
+  }
+}
